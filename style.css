@@ -145,6 +145,7 @@ button { font: inherit; color: inherit; }
 .menu-jump { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin-bottom: 1.4rem; }
 .menu-jump a { background: var(--sand); text-decoration: none; font-weight: 700; padding: .45rem 1rem; font-size: .88rem; }
 .menu-jump a:hover { background: #e6d3b9; }
+.menu-jump a[aria-pressed="true"] { background: var(--dark); color: var(--cream); }
 .menu-grid { display: grid; gap: 1.25rem; max-width: 1040px; margin-inline: auto; }
 .menu-card { border: 1px solid var(--line); background: #fbf6ed; padding: clamp(1rem, 2.6vw, 2rem); }
 .menu-card h2, .menu-contact h2 { font-size: clamp(1.75rem, 3vw, 2.45rem); }

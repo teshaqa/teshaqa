@@ -36,6 +36,8 @@ jobs:
           cp -R assets menu privatesia kushtet _site/
           css_version=$(sha256sum _site/style.css | cut -c1-12)
           sed -i "s|style\.css\"|style.css?v=${css_version}\"|" _site/index.html _site/menu/index.html _site/privatesia/index.html _site/kushtet/index.html
+          js_version=$(sha256sum _site/site.js | cut -c1-12)
+          sed -i "s|site\.js\"|site.js?v=${js_version}\"|" _site/index.html _site/menu/index.html _site/privatesia/index.html _site/kushtet/index.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
